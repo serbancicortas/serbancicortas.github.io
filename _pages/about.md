@@ -26,8 +26,6 @@ I am a Courant Instructor at the [Courant Institute of Mathematical Sciences, Ne
 
 My research interests are partial differential equations, general relativity, and nonlinear wave equations. My research focuses on problems motivated by the weak cosmic censorship conjecture and the existence of naked singularities. Recently, I am working on problems regarding the formation of singularities in compressible fluids as well. I am also interested in the dynamics of cosmological spacetimes, addressing questions such as scattering and singularity formation.
 
-Lean verified proof (10/27/2026) of the following AI written [extension principle](https://serbancicortas.github.io/files/general_extension_principle.pdf), in collaboration with Christoph Kehle, Yakov Shlapentokh-Rothman, and Maxime Van de Moortel: spherically symmetric solutions of the Einstein–Maxwell-charged-scalar-field equations with absolutely continuous initial data and bounded blue-shift along the terminal ingoing cone do not form singularities. Older AI written version, Lean verified (10/07/2026) for the uncharged case, under the uniform bounded blueshift assumption available [here](https://serbancicortas.github.io/files/extension_principle.pdf).
-
 ## Publications
 
 8. On critical collapse in the (2+1)-dimensional Einstein-scalar field system, with [Igor Rodnianski](https://www.math.princeton.edu/people/igor-rodnianski), [arXiv:2612.15843](https://arxiv.org/abs/2612.15843). Lean verification available [here](https://github.com/serbancicortas/critical-collapse-2_1-lean).
@@ -39,6 +37,8 @@ Lean verified proof (10/27/2026) of the following AI written [extension principl
 2. Scattering for the wave equation on de Sitter space in all even spatial dimensions, submitted, [arXiv:2309.07342](https://arxiv.org/abs/2309.07342).
 1. Extensions of Lorentzian Hawking--Page solutions with null singularities, spacelike singularities, and Cauchy horizons of Taub--NUT type, [Ann. Henri Poincaré 26, 3907–3961 (2025)](https://doi.org/10.1007/s00023-024-01507-1), [arXiv:2209.06134](https://arxiv.org/abs/2209.06134).
 {: reversed="reversed"}
+
+Lean verified proof (10/27/2026) of the following AI written [extension principle](https://serbancicortas.github.io/files/general_extension_principle.pdf), in collaboration with Christoph Kehle, Yakov Shlapentokh-Rothman, and Maxime Van de Moortel: spherically symmetric solutions of the Einstein–Maxwell-charged-scalar-field equations with absolutely continuous initial data and bounded blue-shift along the terminal ingoing cone do not form singularities. Older AI written version, Lean verified (10/07/2026) for the uncharged case, under the uniform bounded blueshift assumption available [here](https://serbancicortas.github.io/files/extension_principle.pdf).
  
 ## Talks
 
