@@ -104,13 +104,13 @@ Lean verified proof (10/27/2026) of the following AI written [extension principl
   const toggle = document.createElement('button');
   toggle.type = 'button';
   toggle.className = 'btn';
-  toggle.textContent = 'See older talk';
+  toggle.textContent = 'See older talks';
   toggle.setAttribute('aria-controls', older.id);
   toggle.setAttribute('aria-expanded', 'false');
   toggle.addEventListener('click', () => {
     older.hidden = !older.hidden;
     toggle.setAttribute('aria-expanded', String(!older.hidden));
-    toggle.textContent = older.hidden ? 'See older talk' : 'Hide older talks';
+    toggle.textContent = older.hidden ? 'See older talks' : 'Hide older talks';
   });
   talks.after(toggle, older);
 })();
