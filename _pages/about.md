@@ -42,7 +42,7 @@ Lean verified proof (10/27/2026) of the following AI written [extension principl
  
 ## Talks
 
-* Joint Online Mathematical Relativity Colloquium (JoMaReC), upcoming talk, March 2027
+* Joint Online Mathematical Relativity Colloquium (JoMaReC), upcoming talk, May 2027
 
 * Analysis Seminar, Princeton University, November 2026
 
