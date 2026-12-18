@@ -90,6 +90,32 @@ Lean verified proof (10/27/2026) of the following AI written [extension principl
 
 * Princeton Graduate Student Seminar, February 2023
 
+<script>
+(() => {
+  const talks = document.querySelector('#talks + ul');
+  const visibleCount = 9;
+  if (!talks || talks.children.length <= visibleCount) return;
+
+  const older = document.createElement('ul');
+  older.id = 'older-talks';
+  older.hidden = true;
+  older.append(...Array.from(talks.children).slice(visibleCount));
+
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'btn';
+  toggle.textContent = 'See more';
+  toggle.setAttribute('aria-controls', older.id);
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.addEventListener('click', () => {
+    older.hidden = !older.hidden;
+    toggle.setAttribute('aria-expanded', String(!older.hidden));
+    toggle.textContent = older.hidden ? 'See more' : 'See less';
+  });
+  talks.after(toggle, older);
+})();
+</script>
+
 ## Education
 
 ### PhD in Mathematics, Princeton University, September 2021 - May 2026
